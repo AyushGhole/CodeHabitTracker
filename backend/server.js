@@ -21,7 +21,7 @@ app.use(helmet());
 const allowedOrigins = [
   "http://localhost:5173", // Vite dev
   "http://localhost:3000",
-  "https://codehabittracker-io.onrender.com/",
+  "https://codehabittracker-io.onrender.com",
   process.env.CLIENT_URL, // production frontend
 ];
 
